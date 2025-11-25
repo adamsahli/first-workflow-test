@@ -1,0 +1,10 @@
+name: second-workflow
+on:
+  issues:
+    types: [opened]
+jobs:
+  IssueInformation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Echo issue info
+        run: echo "${{toJSON(github.event)}}"
